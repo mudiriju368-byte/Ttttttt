@@ -1,0 +1,143 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+    transition:0.5s;
+}
+
+header{
+    text-align:center;
+    padding:20px;
+}
+
+#themeBtn{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 20px;
+}
+
+
+.profile-box{
+    text-align:center;
+    padding:40px;
+    width:90%;
+    max-width:500px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    box-shadow:0 0 30px rgba(255,255,255,0.15);
+    animation:float 3s infinite;
+}
+
+
+.profile-box h1{
+    font-size:45px;
+    letter-spacing:3px;
+}
+
+
+.profile-box p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:30px;
+}
+
+
+.card{
+    text-align:center;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    transition:0.4s;
+}
+
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+
+.card i{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+
+.card a{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 20px;
+    border-radius:25px;
+    background:white;
+    color:black;
+    text-decoration:none;
+}
+
+
+.about{
+    margin:30px;
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+}
+
+
+footer{
+    text-align:center;
+    padding:25px;
+    opacity:0.7;
+}
+
+
+@keyframes float{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+
+/* Light Mode */
+
+.light{
+    background:white;
+    color:black;
+}
+
+
+.light .card,
+.light .profile-box,
+.light .about{
+    background:rgba(0,0,0,0.08);
+}
